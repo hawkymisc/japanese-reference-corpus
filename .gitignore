@@ -1,0 +1,6 @@
+/.DS_Store
+__pycache__/
+*.pyc
+/audio/
+/recording_manifest.csv
+/evaluation_scores.csv
